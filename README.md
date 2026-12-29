@@ -6,6 +6,8 @@
 >
 > **The real front door is Courtney Rose's own site: <https://myarchitectera.com/>**
 >
+> It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys.
+>
 > One word from Courtney Rose, and this is changed, handed over or gone. What this home is not: [`UNOFFICIAL.md`](UNOFFICIAL.md).
 <!-- unofficial:end -->
 

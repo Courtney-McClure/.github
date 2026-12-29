@@ -6,7 +6,7 @@
 
 ### For Courtney Rose: what this GitHub thing is, in plain words
 
-*Five minutes, and it asks you for nothing. It is a friend's tribute, made beside your own site and before you were asked. It is public and unofficial, and every page says so first.*
+*Five minutes, and it asks you for nothing. It is a friend's tribute, made beside your own site and before you were asked. It is public and unofficial, and every page says so first. It is still finding its fit with what you are doing, and becomes yours only if you take the keys.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-a3218e?style=flat-square)
 ![Changed](https://img.shields.io/badge/Changed-2026--12--24-6f1761?style=flat-square)
