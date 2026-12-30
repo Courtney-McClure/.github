@@ -10,6 +10,8 @@
 >
 > The name, the picture, the line of words and the links on the organization's page were put there by Christopher, from what Courtney Rose publishes. Courtney Rose did not put them there.
 >
+> It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys.
+>
 > One word from Courtney Rose, and this is changed, handed over or gone. What this home is not: [`UNOFFICIAL.md`](https://github.com/Courtney-McClure/.github/blob/main/UNOFFICIAL.md).
 <!-- unofficial:end -->
 

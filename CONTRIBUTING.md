@@ -6,7 +6,7 @@ This is the default contributing guide for every repository under `Courtney-McCl
 
 ## Before you contribute
 
-This home is unofficial: a friend's tribute. Christopher (drasticstatic on GitHub) made it for Courtney Rose, beside Courtney Rose's own public site, <https://myarchitectera.com/>. This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose. Please:
+This home is unofficial: a friend's tribute. Christopher (drasticstatic on GitHub) made it for Courtney Rose, beside Courtney Rose's own public site, <https://myarchitectera.com/>. This was done before Courtney Rose was asked: one word from Courtney Rose changes it, hands it over or closes it. It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys. Nothing here speaks for Courtney Rose. Please:
 
 - Never write about Courtney Rose beyond Courtney Rose's own published pages, and name the page. No pronoun: write the name.
 - Never make a claim about results, money or health.

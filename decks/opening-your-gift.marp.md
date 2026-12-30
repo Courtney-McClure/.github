@@ -55,7 +55,7 @@ style: |
 
 ## For Courtney Rose: what this GitHub thing is, in plain words
 
-<span class="small">Five minutes. It asks you for nothing. It is a friend's tribute: public, unofficial, and made before you were asked. The same words, as a page you can read any time: OPENING-YOUR-GIFT.md in this home on GitHub.</span>
+<span class="small">Five minutes. It asks you for nothing. It is a friend's tribute: public, unofficial, and made before you were asked. It is still finding its fit with what you are doing, and becomes yours only if you take the keys. The same words, as a page you can read any time: OPENING-YOUR-GIFT.md in this home on GitHub.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 

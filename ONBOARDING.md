@@ -8,7 +8,7 @@ and the first ten minutes, in plain words. Five minutes, and it asks you for not
 ## Who is who
 
 - **Courtney Rose** publishes at <https://myarchitectera.com/>. This home is kept for Courtney Rose, with an owner's seat.
-  This home is public and unofficial, a friend's tribute. Courtney Rose has not been asked, and has not agreed to anything here: one word from Courtney Rose changes it, hands it over or closes it. Nothing here speaks for Courtney Rose.
+  This home is public and unofficial, a friend's tribute. Courtney Rose has not been asked, and has not agreed to anything here: one word from Courtney Rose changes it, hands it over or closes it. It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys. Nothing here speaks for Courtney Rose.
 - **Christopher W** (`@drasticstatic`), with his helpers **Alfred** (Claude Code) and **Littlebird**, is the friend who
   set this home up and keeps these pages. He holds the second key: a spare key, so the place never depends on one person, and
   he is the one to message about any of it.

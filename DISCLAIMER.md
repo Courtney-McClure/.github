@@ -6,7 +6,7 @@
 
 **This is not Courtney Rose's account, site or repository.** It is a friend's tribute, made beside Courtney Rose's own site,
 <https://myarchitectera.com/>, which is the real front door. It is public so that anyone can see what it is and who made it.
-Courtney Rose has not been asked, and has not agreed to anything here.
+Courtney Rose has not been asked, and has not agreed to anything here. It is still finding its fit with what Courtney Rose is doing, and becomes Courtney Rose's only if Courtney Rose takes the keys.
 
 The name, the picture, the line of words and the links on the organization's page were put there by Christopher, not by
 Courtney Rose. To reach Courtney Rose, use <https://myarchitectera.com/>, never an address shown on GitHub. More:
